@@ -4,10 +4,10 @@ import DonaturNavbar from "@/components/donatur/DonaturNavbar";
 
 export default function ProfilPage() {
     const user = {
-        name: "Nama Donatur",
-        email: "donatur@example.com",
-        phone: "0812-3456-7890",
-        address: "Jl. Contoh No. 123",
+        name: "donatur",
+        email: "donatur@gmail.com",
+        phone: "0987",
+        address: "-",
     };
 
     const initials = user.name

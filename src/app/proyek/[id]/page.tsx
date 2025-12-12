@@ -8,21 +8,21 @@ import {
   MapPin, Calendar, Target, Users, Clock, Share2, Leaf, ShieldCheck 
 } from "lucide-react";
 
-// --- INTERFACE SESUAI RESPONS BACKEND ---
 interface ProjectDetail {
-    id: number;
-    title: string;
-    description: string;
-    location: string;
-    duration_months: number;
-    target_amount: number;
-    current_amount: number;
-    donor_count: number;
-    banner_image: string;
-    organization_name: string;
-    category_name: string;
-    days_remaining: number;
-    progress_percentage: number;
+  id: number;
+  title: string;
+  description: string;
+  location: string;
+  duration_months: number;
+  target_amount: number;
+  current_amount: number;
+  fundraised_amount: number; 
+  donor_count: number;
+  banner_image: string;
+  organization_name: string;
+  category_name: string;
+  days_remaining: number;
+  progress_percentage: number;
 }
 
 export default function ProjectDetailPage({ params }: { params: Promise<{ id: string }> }) {
@@ -79,6 +79,7 @@ export default function ProjectDetailPage({ params }: { params: Promise<{ id: st
         duration_months: 0,
         target_amount: 100000,
         current_amount: 0,
+        fundraised_amount: 0,
         donor_count: 0,
         banner_image: "",
         organization_name: "...",
@@ -205,7 +206,7 @@ export default function ProjectDetailPage({ params }: { params: Promise<{ id: st
 
                         <div className="mt-4 mb-6">
                             <p className="text-[#00A651] text-3xl font-extrabold">
-                                {formatRupiah(p.current_amount)}
+                                {formatRupiah(p.fundraised_amount)}
                             </p>
                             <p className="text-gray-400 text-sm mt-1">
                                 dari target <span className="font-medium text-gray-600">{formatRupiah(p.target_amount)}</span>

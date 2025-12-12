@@ -263,7 +263,7 @@ export default function MissionRegisterPage() {
                     </div>
 
                     {/* RIGHT COLUMN: Registration Form */}
-                    <div className="w-full lg:w-[380px] shrink-0">
+                    {/* <div className="w-full lg:w-[380px] shrink-0">
                         <div className="bg-white border border-gray-200 rounded-2xl p-6 shadow-xl sticky top-24">
                             <h2 className="text-xl font-bold text-gray-800 mb-1">Daftar Misi</h2>
                             <p className="text-sm text-gray-500 mb-6">Lengkapi formulir untuk bergabung.</p>
@@ -323,7 +323,7 @@ export default function MissionRegisterPage() {
                                 </p>
                             </div>
                         </div>
-                    </div>
+                    </div> */}
 
                 </div>
             </div>
